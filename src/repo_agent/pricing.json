@@ -1,0 +1,9 @@
+{
+  "_comment": "USD per 1M tokens. Verified 2026-11-30 against platform.claude.com/docs/en/models/overview and console.groq.com/docs/models. Update when providers change prices.",
+  "claude-sonnet-5-5": {"input": 2.0, "output": 10.0},
+  "claude-haiku-5-5": {"input": 0.10, "output": 0.50},
+  "claude-opus-5-5": {"input": 4.0, "output": 20.0},
+  "qwen/qwen3.6-27b": {"input": 0.60, "output": 3.00},
+  "openai/gpt-oss-120b": {"input": 0.15, "output": 0.60},
+  "scripted": {"input": 0.0, "output": 0.0}
+}
