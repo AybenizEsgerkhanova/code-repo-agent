@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-agent"
+version = "1.0.0"
+description = "Code repository debugging agent: finds failing tests, patches code on a branch, verifies, writes PR descriptions."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.75",
+    "openai>=1.50",
+    "fastmcp>=2.12,<5",
+    "jsonschema>=4.20",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "gradio>=4.44",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+repo-agent = "repo_agent.cli:main"
+repo-agent-eval = "repo_agent.eval.runner:main"
+repo-agent-ui = "repo_agent.ui.app:main"
+repo-agent-mcp = "repo_agent.tools.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+repo_agent = ["pricing.json", "prompts/*.md", "eval/tasks.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-p no:cacheprovider"

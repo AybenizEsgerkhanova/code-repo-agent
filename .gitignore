@@ -1,0 +1,31 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Agent runtime output (keep the folders, not the contents)
+logs/*
+!logs/.gitkeep
+eval_results/*
+!eval_results/.gitkeep
+!eval_results/README.md
+.gradio/
+
+# Notebooks / OS
+.ipynb_checkpoints/
+.DS_Store

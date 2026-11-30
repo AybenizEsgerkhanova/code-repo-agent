@@ -1,0 +1,12 @@
+# Runtime (versions tested: anthropic 2.14, openai 3.60, fastmcp 4.2.6, gradio 6.32, Python 3.11-3.13)
+anthropic>=0.75
+openai>=1.50
+fastmcp>=2.12,<5
+jsonschema>=4.20
+pydantic>=2.7
+python-dotenv>=1.0
+gradio>=4.44
+matplotlib>=3.8
+
+# Tests
+pytest>=8
