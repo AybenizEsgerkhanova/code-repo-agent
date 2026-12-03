@@ -1,4 +1,5 @@
 # Runtime (versions tested: anthropic 2.14, openai 3.60, fastmcp 4.2.6, gradio 6.32, Python 3.11-3.13)
+streamlit
 anthropic>=0.75
 openai>=1.50
 fastmcp>=2.12,<5
