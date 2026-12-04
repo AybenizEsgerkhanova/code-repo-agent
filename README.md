@@ -12,7 +12,7 @@ Süni intellekt agentləri kursunun final layihəsi — **Layihə 1**. Agent tan
 |---|---|
 | [docs/design.md](docs/design.md) | Dizayn sənədi: tapşırıq/mühit, arxitektura sxemi, alətlər, risklər (tələb 1, 2, 5) |
 | [docs/architecture.md](docs/architecture.md) | Texniki arxitektura, modullar, yaddaş, model seçimi, məhdudiyyətlər |
-| [docs/test_scenarios.md](docs/test_scenarios.md) | 22 test tapşırığı (az + en), gözlənilən nəticə və alət ardıcıllığı |
+| [docs/test_scenarios.md](docs/test_scenarios.md) | 23 test tapşırığı (az + en), gözlənilən nəticə və alət ardıcıllığı |
 | [src/repo_agent/prompts/CHANGELOG.md](src/repo_agent/prompts/CHANGELOG.md) | Prompt versiyaları (v1 → v3) |
 | [sample_repo/BUGS.md](sample_repo/BUGS.md) | Planlaşdırılmış 6 xəta və 2 prompt injection (cavab açarı) |
 
