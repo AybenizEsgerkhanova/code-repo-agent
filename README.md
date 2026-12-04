@@ -65,6 +65,8 @@ repo-agent-ui            # və ya: python -m repo_agent.ui.app --share
 # Qiymətləndirmə: 3 model × 22 tapşırıq × 2 dil
 repo-agent-eval --models sonnet haiku qwen --out eval_results/main
 repo-agent-eval --models sonnet --tasks C1 S2 --languages az    # sürətli yoxlama
+# Streamlit interfeysi (lokal və ya Streamlit Community Cloud; açarlar st.secrets-dən oxunur)
+streamlit run streamlit_app.py
 
 # Alətləri müstəqil MCP serveri kimi (Claude Desktop, MCP Inspector)
 repo-agent-mcp --repo sample_repo
